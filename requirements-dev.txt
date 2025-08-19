@@ -1,0 +1,8 @@
+Here’s a pip-compatible requirements-dev.txt with clear comments:
+
+Development-only tools (not required at runtime)
+Code formatter: enforces consistent style across the repo
+black==24.8.0
+
+Linter: static analysis for bugs, style, and best practices
+pylint==3.2.6
