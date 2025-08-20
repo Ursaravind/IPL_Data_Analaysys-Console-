@@ -35,7 +35,7 @@ All results are produced from CSVs with efficient streaming (DictReader), and ch
   - matches.csv
   - umpire_country.csv
 - requirements.txt
-- requirements-dev.txt (optional: lint/format tools)
+- requirements-dev.txt (lint/format tools)
 - README.md
 - .gitignore
 
